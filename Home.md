@@ -14,6 +14,10 @@ Zur grundlegenden Programmgestaltung sind folgende Flowcharts zu beachten.
 ### Einstellungs Menü
 ![Einstellungs Menu Flow Chart](https://user-images.githubusercontent.com/47591496/101980728-d8b57200-3c67-11eb-9f93-04030c5f7e02.png)
 
+##Joystick
+https://wiki.seeedstudio.com/Grove-Thumb_Joystick/
+Using ADC 
+
 ## ADC
 Some info about using Analog Digital Converter.
 
