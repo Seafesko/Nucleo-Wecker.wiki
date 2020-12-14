@@ -21,23 +21,16 @@ Using ADC
 ## ADC
 Some info about using Analog Digital Converter.
 
-### ADC voltage regulator(ADVREGEN)
-The ADC has a specific internal voltage regulator:
-- must be enabled and stable before using the ADC
-- uses a buffered copy of the internal voltage reference
-- always enabled when the main voltage regulator is in normal Run mode (MR mode, with the device operating either in Run or Sleep mode).
-
-ADVREG enable sequence:
-ADVREGEN=1 OR  ADCAL=1 OR ADEN=1
-
 ### Calibration (ADCAL)
 The ADC has a calibration feature:
 - until the next ADC power-off
 - must not use the ADC during calibration
 - should be performed before starting A/D conversion
 - removes the offset error which may vary from chip to chip due to process variation
-
-The calibration is initiated by software by setting bit ADCAL=1. Calibration can only be initiated whenthe ADC is disabled (when ADEN=0). ADCAL bit stays at 1 during all the calibration sequence. It is then cleared by hardware as soon the calibration completes. The internal analog calibration is kept if the ADC is disabled (ADEN=0) or if the ADC voltage reference is disabled (ADVREGEN = 0).
+- initiated by software by setting bit ADCAL=1
+- only be initiated whenthe ADC is disabled (when ADEN=0)
+- ADCAL bit stays at 1 during all the calibration sequence. It is then cleared by hardware as soon the calibration completes
+- The internal analog calibration is kept if the ADC is disabled (ADEN=0) or if the ADC voltage reference is disabled (ADVREGEN = 0).
 
 ### ADC on-off control (ADEN, ADDIS, ADRDY)
 - At power-up, the ADC is disabled (ADEN=0)
