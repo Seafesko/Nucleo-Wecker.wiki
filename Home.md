@@ -20,6 +20,7 @@ Using ADC
 
 ## ADC 
 Using Connector A1 on Base Shield, Translates to PA0 and PA1
+Software trigged single read
 - enable Clock for GPIO
 - set GPIO mode for PA0 and PA1 to analog mode (mode 11)
 - enable Clock for ADC
