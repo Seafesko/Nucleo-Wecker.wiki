@@ -20,10 +20,10 @@ Using ADC
 
 ## ADC 
 Using Connector A1 on Base Shield, Translates to PA0 and PA1
-//enable Clock for GPIO
-//set GPIO mode for PA0 and PA1 to analog mode (mode 11)
-//enable Clock for ADC
-// Calibrate
+-enable Clock for GPIO
+-set GPIO mode for PA0 and PA1 to analog mode (mode 11)
+-enable Clock for ADC
+- Calibrate
 	/* The internal analog calibration is kept if the ADC is disabled (ADEN=0) or if the ADC voltage reference is disabled (ADVREGEN = 0). */
 	/* Calibration can only be initiated when the ADC is disabled (when ADEN=0) */
 	/* (1) Ensure that ADEN = 0 */
@@ -31,7 +31,7 @@ Using Connector A1 on Base Shield, Translates to PA0 and PA1
 	/* (3) Set ADCAL=1 */
 	/* (4) Wait until EOCAL=1 */
 	/* (5) Clear EOCAL */
-// ADC Options
+- ADC Options
 	/* (1) Select PCLK by writing 11 in CKMODE */
 	/* (2) Select the auto off mode */
 	/* (3) Select 10 bit resolution */ Völlig Ausreichend für den Usecase.
