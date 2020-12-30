@@ -24,15 +24,15 @@ Using Connector A1 on Base Shield, Translates to PA0 and PA1
 - set GPIO mode for PA0 and PA1 to analog mode (mode 11)
 - enable Clock for ADC
 - Calibrate
-	(1) Ensure that ADEN = 0 
-	(2) Clear ADEN 
-	(3) Set ADCAL=1 
-	(4) Wait until EOCAL=1 
-	(5) Clear EOCAL 
+	1. Ensure that ADEN = 0 
+	2. Clear ADEN 
+	3. Set ADCAL=1 
+	4. Wait until EOCAL=1 
+	5. Clear EOCAL 
 - ADC Options
-	(1) Select PCLK by writing 11 in CKMODE
-	(2) Select the auto off mode
-	(3) Select 10 bit resolution, Ausreichend für den Usecase.
+	1. Select PCLK by writing 11 in CKMODE
+	2. Select the auto off mode
+	3. Select 10 bit resolution, Ausreichend für den Usecase.
 
 
 
